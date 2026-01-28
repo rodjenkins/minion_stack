@@ -1,0 +1,36 @@
+{
+  "name": "Minion Stack Development Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "features": {},
+  "forwardPorts": [],
+  "remoteUser": "rodj",	
+  "workspaceFolder": "/workspace",
+	"mounts": [
+    "source=${localEnv:HOME}/.gitconfig,target=/home/rodj/.gitconfig,type=bind,consistency=cached",
+    "source=${localEnv:HOME}/.aws,target=/home/rodj/.aws,type=bind,consistency=cached",
+    "source=${localEnv:HOME}/.ssh,target=/home/rodj/.ssh,type=bind,consistency=cached"
+  ],
+
+  "customizations":{
+    "vscode": {
+      "extensions":[
+        "ms-vscode-remote.remote-containers",
+        "ms-vscode-remote.remote-ssh",
+        "ms-vscode-remote.remote-ssh-edit",
+        "ms-vscode-remote.remote-wsl",
+        "ms-vscode.vscode-node-azure-pack",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker",
+        "formulahendry.auto-close-tag",
+        "formulahendry.auto-rename-tag",
+        "christian-kohler.path-intellisense",
+        "eamodio.gitlens",
+        "mhutchie",
+        "github.copilot-chat"
+      ]
+    }
+  }
+}
