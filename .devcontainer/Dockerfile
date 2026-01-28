@@ -4,7 +4,7 @@ WORKDIR /workspace
 
 # Update package lists
 RUN apt-get update && \
-  apt-get install -y --no-install-recommends sudo git && \
+  apt-get install -y sudo git && \
   rm -rf /var/lib/apt/lists/*
 
 # Create rodj user and group
